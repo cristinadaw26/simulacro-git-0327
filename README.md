@@ -15,3 +15,5 @@ Este proyecto corresponde al simulacro de Git. Mi código es **0327**.
 | .gitignore | Indica qué archivos no deben subirse al repositorio. |
 
 [Visita nuestra web](https://cristinadaw26.github.io/simulacro-git-0327/)
+
+Prueba de sincronización remota.
