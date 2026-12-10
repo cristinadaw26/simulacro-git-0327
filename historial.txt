@@ -1,4 +1,6 @@
-* cc0f5ac (HEAD -> main, tag: v1.0, origin/main) Revisar el pie de página 0327 (#NUMERO)
+* f474329 (HEAD -> main, origin/main) Update README.md
+* e7262f1 Añadir el historial
+* cc0f5ac (tag: v1.0) Revisar el pie de página 0327 (#NUMERO)
 * 9c659ba Resolver conflicto del correo
 * a380d0c Actualizar correo de contacto
 * b896522 Añadir correo
