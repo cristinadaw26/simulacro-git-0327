@@ -1,0 +1,16 @@
+* cc0f5ac (HEAD -> main, tag: v1.0, origin/main) Revisar el pie de página 0327 (#NUMERO)
+* 9c659ba Resolver conflicto del correo
+* a380d0c Actualizar correo de contacto
+* b896522 Añadir correo
+*   3180bdc Resolver el conflicto del eslogan
+|\  
+| * 138066c Añadir eslogan
+* | 4bea953 Cambiar eslogan en main
+|/  
+*   70a6f2f Merge pull request #1 from cristinadaw26/novedades
+|\  
+| * cf694e5 (origin/novedades) Añadir la próxima película
+|/  
+* 5a8cc19 Añadir mi película
+* 1a761a2 Añadir el README
+* 254675d Commit inicial 0327
